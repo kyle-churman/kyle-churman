@@ -1,6 +1,7 @@
 ## 💫 About Me:
 
 🌱 Currently learning React and becoming more familiar with Azure
+
 🚀 Building cool projects
 
 ---
