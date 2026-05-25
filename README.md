@@ -1,11 +1,3 @@
-## 💫 About Me:
-
-🌱 Currently learning React and becoming more familiar with Azure
-
-🚀 Building cool projects
-
----
-
 ## 💻 Current Tech Stack:
 ![Markdown](https://img.shields.io/badge/markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
